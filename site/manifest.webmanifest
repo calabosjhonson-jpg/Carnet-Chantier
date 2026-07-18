@@ -1,0 +1,16 @@
+{
+  "name": "Carnet Chantier ASPC",
+  "short_name": "Carnet ASPC",
+  "description": "Compagnon terrain du Contract Administrator & QS — ASPC PMC pour OCP, Jorf Lasfar",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070d12",
+  "theme_color": "#070d12",
+  "lang": "fr",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
